@@ -85,7 +85,9 @@ td.sitecell a.site:hover{text-decoration:underline;color:var(--accent)}
 .acts a svg{width:14px;height:14px;display:block}
 .acts a:hover{border-color:var(--accent);color:var(--accent);background:var(--card)}
 .acts a.disabled{opacity:.3;pointer-events:none}
-td.actscell{white-space:nowrap}
+td.actscell{white-space:nowrap;position:sticky;right:0;background:var(--card);z-index:2;box-shadow:-9px 0 11px -9px rgba(15,44,77,.30)}
+tbody tr:hover td.actscell{background:var(--paper-2)}
+thead th:last-child{position:sticky;right:0;background:var(--paper-2);z-index:3;box-shadow:-9px 0 11px -9px rgba(15,44,77,.30)}
 .empty{padding:40px;text-align:center;color:var(--ink-soft);font-family:'Spline Sans Mono',monospace}
 footer{margin-top:46px;border-top:1px solid var(--line);padding-top:16px;font-size:12px;color:var(--ink-soft);font-family:'Spline Sans Mono',monospace;display:flex;flex-wrap:wrap;gap:6px 20px;justify-content:space-between}
 @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
